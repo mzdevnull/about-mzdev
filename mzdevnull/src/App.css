@@ -111,18 +111,17 @@ h1, h2, h3, h4 { margin: 0; font-family: Unbounded, 'Arial Black', system-ui, sa
 .workflow-step>span { color: var(--lemon); font: 700 13px Unbounded, system-ui, sans-serif; }
 .workflow-step strong { font-size: 14px; }.workflow-step small { color: rgba(244,243,255,.68); font-size: 11px; line-height: 1.45; }
 
-.threadline-tile { gap: 14px; }
 .tl { display: flex; min-height: 100%; align-items: stretch; gap: 22px; }
 .txt { display: flex; min-width: 0; flex: 1; flex-direction: column; align-items: flex-start; gap: 14px; }
 .txt .chips { margin-top: auto; }.txt p { max-width: 45ch; }
 .mock { display: flex; width: 210px; flex: 0 0 210px; flex-direction: column; align-self: flex-end; gap: 8px; transform: rotate(3deg); border-radius: 22px; padding: 14px; background: #fff; color: var(--dk); box-shadow: 0 18px 40px rgba(20,18,47,.25); }
 .mock>b { font: 700 14px Unbounded, system-ui, sans-serif; }.mock .f { display: flex; align-items: center; justify-content: space-between; gap: 7px; border-radius: 12px; padding: 11px 12px; background: #f3f1ff; font-size: 12px; font-weight: 600; }.mock .f span { display: flex; align-items: center; }.mock .f i { display: inline-block; width: 10px; height: 10px; flex: 0 0 10px; margin-right: 8px; border-radius: 3px; background: var(--blue); }.mock small { color: #6b6890; font-size: 10px; font-weight: 600; }.mock .line { position: relative; height: 2px; margin: 14px 6px 4px; background: var(--line); }.mock .line i { position: absolute; top: -4px; width: 10px; height: 10px; border-radius: 50%; background: var(--tang); }
-.mini-project { min-height: 225px; }.mini-project h3 { margin-top: auto; }.mini-project>p { font-size: 14px; line-height: 1.45; }.mini-project .chips span { font-size: 11px; padding: 5px 9px; }.mini-project .chips { margin-top: auto; }
+.mini-project { min-height: 225px; }.mini-project h3 { margin-top: 0; }.mini-project>p { font-size: 14px; line-height: 1.45; }.mini-project .chips span { font-size: 11px; padding: 5px 9px; }.mini-project .chips { margin-top: 0; }
+.mini-project.paper .tile-index { color: var(--mute); }
 .projects-heading { grid-column: 1 / -1; display: grid; gap: 12px; padding: 8px 4px 2px; }
 .projects-heading h2 { font-size: clamp(28px, 4vw, 48px); }
 .projects-heading>p { max-width: 70ch; color: var(--mute); line-height: 1.55; }
-.projects-heading h3, .projects-subheading { grid-column: 1 / -1; margin: 12px 4px 0; font: 700 13px Onest, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
-.projects-subheading { margin: 18px 4px 0; }
+.projects-heading h3 { grid-column: 1 / -1; margin: 12px 4px 0; font: 700 13px Onest, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 .project-status { font-size: 12px !important; font-weight: 700; }
 .project-visual { display: flex; min-height: 58px; flex-direction: column; justify-content: center; gap: 6px; margin-top: 4px; border: 1px solid rgba(20,18,47,.2); border-radius: 14px; padding: 10px 12px; background: rgba(255,255,255,.24); }
 .project-visual strong { font-size: 12px; }.project-visual small { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
@@ -133,15 +132,8 @@ h1, h2, h3, h4 { margin: 0; font-family: Unbounded, 'Arial Black', system-ui, sa
 .pulse { display: flex; height: 55px; align-items: flex-end; gap: 6px; margin-top: auto; }.pulse i { flex: 1; border-radius: 5px 5px 2px 2px; background: #c8b9ff; }.pulse i:last-child { background: var(--mint); }
 .term { margin-top: auto; border-radius: 16px; padding: 14px 16px; background: #05040f; color: #a9a6cc; font: 500 12px/1.8 ui-monospace, SFMono-Regular, Menlo, monospace; }.term .y { color: var(--lemon); }.term .g { color: var(--mint); }
 
-.plan-card { min-height: 295px; }.plan-card .win, .plan-card .board, .history-mark { margin-top: auto; }
-.win { display: grid; grid-template-columns: 56px 1fr; gap: 10px; margin-top: auto; border-radius: 16px; padding: 12px; background: rgba(255,255,255,.14); }
-.win .sb { display: flex; flex-direction: column; gap: 6px; }.win .sb i { height: 10px; border-radius: 4px; background: rgba(255,255,255,.4); }
-.win .mn { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }.win .mn i { height: 42px; border-radius: 10px; background: rgba(255,255,255,.28); }.win .mn i:first-child { background: var(--lemon); }
-.board { position: relative; height: 110px; margin-top: auto; }.board .note { position: absolute; display: block; border-radius: 10px; box-shadow: 0 8px 18px rgba(20,18,47,.2); }.note-a { top: 12%; left: 4%; width: 64px; height: 54px; transform: rotate(-6deg); background: var(--lemon); }.note-b { top: 35%; left: 36%; width: 76px; height: 47px; transform: rotate(4deg); background: #fff; }.note-c { top: 6%; right: 5%; width: 60px; height: 60px; transform: rotate(8deg); border-radius: 50% !important; background: var(--lilac); }
-.cur { position: absolute; border-radius: 99px 99px 99px 2px; padding: 4px 9px; color: #fff; font-size: 10px; font-weight: 600; }.cur-a { top: 5%; left: 26%; background: var(--dk); }.cur-b { right: 5%; bottom: 2%; background: var(--blue); }
-.history-mark { display: flex; height: 58px; align-items: flex-end; gap: 6px; }.history-mark i { width: 12%; height: 25%; border-radius: 6px 6px 0 0; background: rgba(20,18,47,.3); }.history-mark i:nth-child(2n) { height: 52%; }.history-mark i:nth-child(3n) { height: 75%; }.history-mark i:last-child { height: 100%; background: var(--blue); }
 .about-card>p { line-height: 1.6; }.interest-list { display: grid; gap: 7px; margin-top: auto !important; font-size: 13px; }.interest-list strong { font-size: 10px; letter-spacing: .1em; }
-.journey-card { gap: 18px; }.steps { display: flex; flex-direction: column; gap: 0; margin: 0; padding: 0; list-style: none; }.steps li { display: grid; grid-template-columns: 34px 1fr; gap: 14px; border-top: 1px solid var(--line); padding: 12px 0; }.steps li:first-child { border-top: 0; padding-top: 0; }.steps li>b { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; background: var(--blue); color: #fff; font: 700 13px Unbounded, system-ui, sans-serif; }.steps li:last-child>b { border: 2px dashed var(--mute); background: transparent; color: var(--on); }.steps strong { display: block; font-weight: 600; }.steps span { display: block; color: var(--mute); font-size: 14px; line-height: 1.45; }
+.journey-card { gap: 18px; }.steps { display: flex; flex-direction: column; gap: 0; margin: 0; padding: 0; list-style: none; }.steps li { display: grid; grid-template-columns: 34px 1fr; gap: 14px; border-top: 1px solid var(--line); padding: 12px 0; }.steps li:first-child { border-top: 0; padding-top: 0; }.steps li>b { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; background: var(--blue); color: #fff; font: 700 13px Unbounded, system-ui, sans-serif; }.steps strong { display: block; font-weight: 600; }.steps span { display: block; color: var(--mute); font-size: 14px; line-height: 1.45; }
 .contact-card { gap: 22px; }.contact-card h2 { max-width: 25ch; font-size: clamp(23px, 2.7vw, 38px); }.contact-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }.mail { display: inline-block; width: fit-content; font: 700 clamp(24px, 5vw, 68px)/1.08 Unbounded, system-ui, sans-serif; letter-spacing: -.04em; text-decoration: none; overflow-wrap: anywhere; }.mail:hover { text-decoration: underline; text-underline-offset: 8px; }.copy-btn { margin-top: 0; }.foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 16px 8px 28px; color: var(--mute); font-size: 14px; }
 .pop { animation: pop .7s cubic-bezier(.2,.9,.3,1.2) both; }.pop:nth-child(2) { animation-delay: .1s; }.pop:nth-child(3) { animation-delay: .2s; }
 @keyframes pop { from { opacity: 0; transform: scale(.94) translateY(14px); } to { opacity: 1; transform: none; } }
@@ -196,7 +188,6 @@ h1, h2, h3, h4 { margin: 0; font-family: Unbounded, 'Arial Black', system-ui, sa
   .mini-project h3 { margin-top: 10px; }
   .mini-project .chips { margin-top: auto; }
   .mock { max-width: 100%; }
-  .plan-card { min-height: 270px; }
   .about-card { min-height: 290px; }
   .journey-card { min-height: 0; }
   .steps span { font-size: 13px; }
